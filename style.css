@@ -1,0 +1,233 @@
+/* estilos gerais */
+
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  font-family: Arial;
+  background-color: #f7f7f7;
+  margin-top: 60px;
+  display: grid;
+  justify-items: center;
+  gap: 60px;
+}
+
+dt,
+dd {
+  list-style: none;
+  padding: 0px;
+  margin: 0px;
+}
+
+a {
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+p {
+  font-size: 1.25rem;
+}
+
+/* estilos específicos */
+
+header {
+  display: grid;
+  justify-items: center;
+}
+
+header nav ul {
+  display: flex;
+  list-style: none;
+  padding: 0px;
+  margin: 0px;
+  margin-top: 60px;
+  gap: 15px;
+}
+
+.itemNav {
+  padding: 15px 30px;
+  background-color: white;
+  color: black;
+  border-radius: 4px;
+  border: 2px solid white;
+}
+
+.itemNav:hover {
+  border: 2px solid #ee2211;
+  transition: 0.2s;
+}
+
+main {
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+main article {
+  background: white;
+  display: grid;
+  padding: 40px;
+  justify-items: right;
+  align-items: center;
+  text-align: right;
+  position: relative;
+}
+
+main article h1::before {
+  content: "";
+  display: inline-block;
+  position: absolute;
+  background-color: #ee2211;
+  width: 60px;
+  height: 4px;
+  right: -30px;
+  top: 30px;
+}
+
+main img {
+  max-width: 100%;
+}
+
+main article a {
+  background-color: #ee2211;
+  padding: 15px 30px;
+  border-radius: 4px;
+  color: white;
+}
+
+main article a:hover {
+  background-color: #900;
+  transition: 0.2s;
+}
+
+main h2 {
+  background-image: url("./assets/onda.svg");
+  text-align: right;
+  align-content: center;
+  color: #c6c6c6;
+  font-size: 4rem;
+  padding: calc(40rem / 16);
+}
+
+main section {
+  position: relative;
+  background-color: white;
+  padding: 40px;
+}
+
+.item:nth-child(odd) {
+  background-color: #f7f7f7;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  padding: 20px;
+  gap: 10px 20px;
+}
+
+.item:hover::before {
+  content: "";
+  position: absolute;
+  align-self: center;
+  background-color: #ee2211;
+  left: 35px;
+  width: 3px;
+  height: 120px;
+}
+
+.item img {
+  grid-column: 1;
+}
+
+.item dt,
+dd {
+  grid-column: 2;
+}
+
+.item dt {
+  font-weight: 700;
+  font-size: calc(18.72rem / 16);
+}
+
+.item dd {
+  font-size: calc(20rem / 16);
+}
+
+footer {
+  display: block;
+  background-color: white;
+  width: 100%;
+  text-align: center;
+  justify-items: center;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+@media screen and (max-width: 800px) {
+  header {
+    max-width: 100vw;
+  }
+  header nav ul {
+    gap: 10px;
+    margin-top: 30px;
+  }
+  main article h1::before {
+    display: none;
+  }
+  main h2 {
+    font-size: 2rem;
+    text-align: center;
+    padding: 40px 10px;
+  }
+  .itemNav {
+    padding: 8px 16px;
+    font-size: 0.75rem;
+  }
+  main {
+    max-width: 100vw;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(4, 42vh);
+  }
+  main img {
+    max-width: 100%;
+  }
+  main article {
+    text-align: center;
+    justify-items: center;
+    align-content: center;
+    padding: 40px 10px;
+    gap: 15px;
+  }
+  main article h1 {
+    font-size: 1.75rem;
+  }
+  main article p,
+  .item dd {
+    font-size: 1rem;
+  }
+  main article a {
+    padding: 8px 16px;
+    font-size: 1rem;
+  }
+  main section {
+    padding: 0 10px;
+    align-content: center;
+  }
+  .item {
+    padding: 10px;
+    gap: 10px;
+  }
+  .item:hover::before {
+    left: 10px;
+    height: 98px;
+  }
+  footer {
+    padding: 20px;
+  }
+  footer p {
+    font-size: 1rem;
+  }
+}
